@@ -1,0 +1,5 @@
+time,order_id,status,tracking,label,note
+2026-12-05T21:17:43,1001,OK,MOCK2117431001,labels/1001.pdf,Ceramic mug x2; Tea set x1
+2026-12-05T21:17:43,1002,OK,MOCK2117431002,labels/1002.pdf,Wool scarf x1
+2026-12-05T21:17:43,1003,OK,MOCK2117431003,labels/1003.pdf,Candle set x3
+2026-12-05T21:17:43,1004,ERROR,,,Missing fields: zip

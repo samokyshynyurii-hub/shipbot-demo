@@ -1,0 +1,82 @@
+{
+  "brand": "ShipBot",
+  "thumbnail_scene": 7,
+  "scenes": [
+    {
+      "type": "title",
+      "duration": 5,
+      "title": "Still making shipping labels by hand?",
+      "subtitle": "Copy the address. Paste. Check. Repeat — for every single order.",
+      "caption": "Small online stores lose hours every week on this"
+    },
+    {
+      "type": "bullets",
+      "duration": 6,
+      "title": "ShipBot does it for you",
+      "items": [
+        "Reads your orders export (CSV / spreadsheet)",
+        "Combines items into one parcel per order",
+        "Catches bad addresses before you pay for a label",
+        "Creates ready-to-print FedEx labels — in seconds"
+      ],
+      "caption": "One run. Every order."
+    },
+    {
+      "type": "table",
+      "duration": 8,
+      "title": "1. Your orders export",
+      "csv": "../orders.csv",
+      "columns": ["order_id", "customer_name", "street", "city", "state", "zip", "item", "qty", "weight_lb"],
+      "highlight": {"column": "zip", "empty": true},
+      "note": "Order 1004 has no ZIP code — ShipBot will catch it",
+      "caption": "5 rows, 4 orders — exactly as your store exports them"
+    },
+    {
+      "type": "terminal",
+      "duration": 10,
+      "title": "2. One command",
+      "command": "python src/shipbot.py",
+      "output_file": "run_output.txt",
+      "caption": "Real run — every order processed in under a second"
+    },
+    {
+      "type": "image",
+      "duration": 7,
+      "title": "3. Ready-to-print labels",
+      "path": "label-1001.pdf",
+      "crop": [0.06, 0.04, 0.72, 0.30],
+      "badge": "DEMO MODE",
+      "caption": "One PDF label per order (FedEx API in live mode)"
+    },
+    {
+      "type": "table",
+      "duration": 7,
+      "title": "4. A clear report",
+      "csv": "results.csv",
+      "columns": ["order_id", "status", "tracking", "label", "note"],
+      "highlight": {"column": "status", "equals": "ERROR"},
+      "note": "Tracking numbers saved. Problems listed — nothing slips through.",
+      "note_color": "accent",
+      "caption": "Run it again anytime — no duplicate labels"
+    },
+    {
+      "type": "bullets",
+      "duration": 6,
+      "title": "Built around your setup",
+      "items": [
+        "Shopify · Etsy · eBay · WooCommerce · spreadsheets",
+        "FedEx · UPS · USPS · ShipStation · Shippo",
+        "Tracking numbers back to your store",
+        "Custom rules for your products and packaging"
+      ],
+      "caption": "Your columns and your carrier — I adapt it for you"
+    },
+    {
+      "type": "cta",
+      "duration": 6,
+      "title": "Save 5+ hours a week",
+      "subtitle": "I build custom shipping and order automation for small online stores.",
+      "button": "Message me — let's automate your shipping"
+    }
+  ]
+}

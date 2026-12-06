@@ -1,0 +1,6 @@
+order_id,customer_name,phone,street,city,state,zip,country,item,qty,weight_lb
+1001,Olena Kovalenko,3105550101,123 Main St,Los Angeles,CA,90012,US,Ceramic mug,2,1.5
+1001,Olena Kovalenko,3105550101,123 Main St,Los Angeles,CA,90012,US,Tea set,1,3.0
+1002,Mark Johnson,8185550199,4500 Ventura Blvd,Sherman Oaks,CA,91403,US,Wool scarf,1,0.8
+1003,Anna Petrenko,7025550123,900 Las Vegas Blvd,Las Vegas,NV,89101,US,Candle set,3,2.2
+1004,No Zip Person,2125550000,1 Broadway,New York,NY,,US,Notebook,1,0.5
