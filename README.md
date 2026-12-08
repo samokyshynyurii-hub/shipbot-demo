@@ -5,6 +5,8 @@ checks the address, and creates a ready-to-print FedEx label — for every order
 
 Built for small online stores (Shopify, Etsy, eBay, WooCommerce, or just a spreadsheet) that still create labels by hand.
 
+![ShipBot: orders CSV in, labels and a clear report out](media/shipbot-card.png)
+
 ## What it does
 
 ```
